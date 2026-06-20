@@ -1,0 +1,722 @@
+[
+  {
+    "series": "PnL",
+    "metric_name": "mape_drift",
+    "baseline_value": 0.0786,
+    "current_value": 0.0985,
+    "drift_pct": 0.2532,
+    "severity": "warning",
+    "threshold": 0.3,
+    "checked_at": "2026-02-23T20:16:29.057841"
+  },
+  {
+    "series": "PnL",
+    "metric_name": "psi",
+    "baseline_value": 0.0,
+    "current_value": 0.2975,
+    "drift_pct": 0.2975,
+    "severity": "critical",
+    "threshold": 0.2,
+    "checked_at": "2026-02-23T20:16:29.057841"
+  },
+  {
+    "series": "PnL",
+    "metric_name": "coverage_90",
+    "baseline_value": 0.9,
+    "current_value": 0.948,
+    "drift_pct": 0.048,
+    "severity": "ok",
+    "threshold": 0.6,
+    "checked_at": "2026-02-23T20:16:29.057841"
+  },
+  {
+    "series": "PnL",
+    "metric_name": "ks_pvalue",
+    "baseline_value": 0.05,
+    "current_value": 0.0313,
+    "drift_pct": 0.0187,
+    "severity": "warning",
+    "threshold": 0.05,
+    "checked_at": "2026-02-23T20:16:29.057841"
+  },
+  {
+    "series": "VaR_1d",
+    "metric_name": "mape_drift",
+    "baseline_value": 0.1115,
+    "current_value": 0.2008,
+    "drift_pct": 0.8009,
+    "severity": "critical",
+    "threshold": 0.3,
+    "checked_at": "2026-02-23T20:16:29.059806"
+  },
+  {
+    "series": "VaR_1d",
+    "metric_name": "psi",
+    "baseline_value": 0.0,
+    "current_value": 0.1397,
+    "drift_pct": 0.1397,
+    "severity": "warning",
+    "threshold": 0.2,
+    "checked_at": "2026-02-23T20:16:29.059806"
+  },
+  {
+    "series": "VaR_1d",
+    "metric_name": "coverage_90",
+    "baseline_value": 0.9,
+    "current_value": 0.9,
+    "drift_pct": 0.0,
+    "severity": "ok",
+    "threshold": 0.6,
+    "checked_at": "2026-02-23T20:16:29.059806"
+  },
+  {
+    "series": "VaR_1d",
+    "metric_name": "ks_pvalue",
+    "baseline_value": 0.05,
+    "current_value": 0.4202,
+    "drift_pct": -0.3702,
+    "severity": "ok",
+    "threshold": 0.05,
+    "checked_at": "2026-02-23T20:16:29.059806"
+  },
+  {
+    "series": "Volatility",
+    "metric_name": "mape_drift",
+    "baseline_value": 0.1031,
+    "current_value": 0.0946,
+    "drift_pct": -0.0824,
+    "severity": "ok",
+    "threshold": 0.3,
+    "checked_at": "2026-02-23T20:16:29.061695"
+  },
+  {
+    "series": "Volatility",
+    "metric_name": "psi",
+    "baseline_value": 0.0,
+    "current_value": 0.2889,
+    "drift_pct": 0.2889,
+    "severity": "critical",
+    "threshold": 0.2,
+    "checked_at": "2026-02-23T20:16:29.061695"
+  },
+  {
+    "series": "Volatility",
+    "metric_name": "coverage_90",
+    "baseline_value": 0.9,
+    "current_value": 0.911,
+    "drift_pct": 0.011,
+    "severity": "ok",
+    "threshold": 0.6,
+    "checked_at": "2026-02-23T20:16:29.062702"
+  },
+  {
+    "series": "Volatility",
+    "metric_name": "ks_pvalue",
+    "baseline_value": 0.05,
+    "current_value": 0.1441,
+    "drift_pct": -0.0941,
+    "severity": "ok",
+    "threshold": 0.05,
+    "checked_at": "2026-02-23T20:16:29.062702"
+  },
+  {
+    "series": "PnL",
+    "metric_name": "mape_drift",
+    "baseline_value": 0.0786,
+    "current_value": 0.0985,
+    "drift_pct": 0.2532,
+    "severity": "warning",
+    "threshold": 0.3,
+    "checked_at": "2026-02-23T20:23:12.560470"
+  },
+  {
+    "series": "PnL",
+    "metric_name": "psi",
+    "baseline_value": 0.0,
+    "current_value": 0.2975,
+    "drift_pct": 0.2975,
+    "severity": "critical",
+    "threshold": 0.2,
+    "checked_at": "2026-02-23T20:23:12.561403"
+  },
+  {
+    "series": "PnL",
+    "metric_name": "coverage_90",
+    "baseline_value": 0.9,
+    "current_value": 0.948,
+    "drift_pct": 0.048,
+    "severity": "ok",
+    "threshold": 0.6,
+    "checked_at": "2026-02-23T20:23:12.561403"
+  },
+  {
+    "series": "PnL",
+    "metric_name": "ks_pvalue",
+    "baseline_value": 0.05,
+    "current_value": 0.0313,
+    "drift_pct": 0.0187,
+    "severity": "warning",
+    "threshold": 0.05,
+    "checked_at": "2026-02-23T20:23:12.561403"
+  },
+  {
+    "series": "VaR_1d",
+    "metric_name": "mape_drift",
+    "baseline_value": 0.1115,
+    "current_value": 0.2008,
+    "drift_pct": 0.8009,
+    "severity": "critical",
+    "threshold": 0.3,
+    "checked_at": "2026-02-23T20:23:12.563816"
+  },
+  {
+    "series": "VaR_1d",
+    "metric_name": "psi",
+    "baseline_value": 0.0,
+    "current_value": 0.1397,
+    "drift_pct": 0.1397,
+    "severity": "warning",
+    "threshold": 0.2,
+    "checked_at": "2026-02-23T20:23:12.563816"
+  },
+  {
+    "series": "VaR_1d",
+    "metric_name": "coverage_90",
+    "baseline_value": 0.9,
+    "current_value": 0.9,
+    "drift_pct": 0.0,
+    "severity": "ok",
+    "threshold": 0.6,
+    "checked_at": "2026-02-23T20:23:12.563816"
+  },
+  {
+    "series": "VaR_1d",
+    "metric_name": "ks_pvalue",
+    "baseline_value": 0.05,
+    "current_value": 0.4202,
+    "drift_pct": -0.3702,
+    "severity": "ok",
+    "threshold": 0.05,
+    "checked_at": "2026-02-23T20:23:12.563816"
+  },
+  {
+    "series": "Volatility",
+    "metric_name": "mape_drift",
+    "baseline_value": 0.1031,
+    "current_value": 0.0946,
+    "drift_pct": -0.0824,
+    "severity": "ok",
+    "threshold": 0.3,
+    "checked_at": "2026-02-23T20:23:12.566922"
+  },
+  {
+    "series": "Volatility",
+    "metric_name": "psi",
+    "baseline_value": 0.0,
+    "current_value": 0.2889,
+    "drift_pct": 0.2889,
+    "severity": "critical",
+    "threshold": 0.2,
+    "checked_at": "2026-02-23T20:23:12.566922"
+  },
+  {
+    "series": "Volatility",
+    "metric_name": "coverage_90",
+    "baseline_value": 0.9,
+    "current_value": 0.911,
+    "drift_pct": 0.011,
+    "severity": "ok",
+    "threshold": 0.6,
+    "checked_at": "2026-02-23T20:23:12.566922"
+  },
+  {
+    "series": "Volatility",
+    "metric_name": "ks_pvalue",
+    "baseline_value": 0.05,
+    "current_value": 0.1441,
+    "drift_pct": -0.0941,
+    "severity": "ok",
+    "threshold": 0.05,
+    "checked_at": "2026-02-23T20:23:12.566922"
+  },
+  {
+    "series": "PnL",
+    "metric_name": "mape_drift",
+    "baseline_value": 0.0786,
+    "current_value": 0.0985,
+    "drift_pct": 0.2532,
+    "severity": "warning",
+    "threshold": 0.3,
+    "checked_at": "2026-02-23T20:25:15.636202"
+  },
+  {
+    "series": "PnL",
+    "metric_name": "psi",
+    "baseline_value": 0.0,
+    "current_value": 0.2975,
+    "drift_pct": 0.2975,
+    "severity": "critical",
+    "threshold": 0.2,
+    "checked_at": "2026-02-23T20:25:15.636202"
+  },
+  {
+    "series": "PnL",
+    "metric_name": "coverage_90",
+    "baseline_value": 0.9,
+    "current_value": 0.948,
+    "drift_pct": 0.048,
+    "severity": "ok",
+    "threshold": 0.6,
+    "checked_at": "2026-02-23T20:25:15.636202"
+  },
+  {
+    "series": "PnL",
+    "metric_name": "ks_pvalue",
+    "baseline_value": 0.05,
+    "current_value": 0.0313,
+    "drift_pct": 0.0187,
+    "severity": "warning",
+    "threshold": 0.05,
+    "checked_at": "2026-02-23T20:25:15.636202"
+  },
+  {
+    "series": "VaR_1d",
+    "metric_name": "mape_drift",
+    "baseline_value": 0.1115,
+    "current_value": 0.2008,
+    "drift_pct": 0.8009,
+    "severity": "critical",
+    "threshold": 0.3,
+    "checked_at": "2026-02-23T20:25:15.638198"
+  },
+  {
+    "series": "VaR_1d",
+    "metric_name": "psi",
+    "baseline_value": 0.0,
+    "current_value": 0.1397,
+    "drift_pct": 0.1397,
+    "severity": "warning",
+    "threshold": 0.2,
+    "checked_at": "2026-02-23T20:25:15.638198"
+  },
+  {
+    "series": "VaR_1d",
+    "metric_name": "coverage_90",
+    "baseline_value": 0.9,
+    "current_value": 0.9,
+    "drift_pct": 0.0,
+    "severity": "ok",
+    "threshold": 0.6,
+    "checked_at": "2026-02-23T20:25:15.638198"
+  },
+  {
+    "series": "VaR_1d",
+    "metric_name": "ks_pvalue",
+    "baseline_value": 0.05,
+    "current_value": 0.4202,
+    "drift_pct": -0.3702,
+    "severity": "ok",
+    "threshold": 0.05,
+    "checked_at": "2026-02-23T20:25:15.638198"
+  },
+  {
+    "series": "Volatility",
+    "metric_name": "mape_drift",
+    "baseline_value": 0.1031,
+    "current_value": 0.0946,
+    "drift_pct": -0.0824,
+    "severity": "ok",
+    "threshold": 0.3,
+    "checked_at": "2026-02-23T20:25:15.640203"
+  },
+  {
+    "series": "Volatility",
+    "metric_name": "psi",
+    "baseline_value": 0.0,
+    "current_value": 0.2889,
+    "drift_pct": 0.2889,
+    "severity": "critical",
+    "threshold": 0.2,
+    "checked_at": "2026-02-23T20:25:15.640203"
+  },
+  {
+    "series": "Volatility",
+    "metric_name": "coverage_90",
+    "baseline_value": 0.9,
+    "current_value": 0.911,
+    "drift_pct": 0.011,
+    "severity": "ok",
+    "threshold": 0.6,
+    "checked_at": "2026-02-23T20:25:15.640203"
+  },
+  {
+    "series": "Volatility",
+    "metric_name": "ks_pvalue",
+    "baseline_value": 0.05,
+    "current_value": 0.1441,
+    "drift_pct": -0.0941,
+    "severity": "ok",
+    "threshold": 0.05,
+    "checked_at": "2026-02-23T20:25:15.640203"
+  },
+  {
+    "series": "PnL",
+    "metric_name": "mape_drift",
+    "baseline_value": 0.0786,
+    "current_value": 0.0985,
+    "drift_pct": 0.2532,
+    "severity": "warning",
+    "threshold": 0.3,
+    "checked_at": "2026-02-23T20:41:30.229736"
+  },
+  {
+    "series": "PnL",
+    "metric_name": "psi",
+    "baseline_value": 0.0,
+    "current_value": 0.2975,
+    "drift_pct": 0.2975,
+    "severity": "critical",
+    "threshold": 0.2,
+    "checked_at": "2026-02-23T20:41:30.229736"
+  },
+  {
+    "series": "PnL",
+    "metric_name": "coverage_90",
+    "baseline_value": 0.9,
+    "current_value": 0.948,
+    "drift_pct": 0.048,
+    "severity": "ok",
+    "threshold": 0.6,
+    "checked_at": "2026-02-23T20:41:30.229736"
+  },
+  {
+    "series": "PnL",
+    "metric_name": "ks_pvalue",
+    "baseline_value": 0.05,
+    "current_value": 0.0313,
+    "drift_pct": 0.0187,
+    "severity": "warning",
+    "threshold": 0.05,
+    "checked_at": "2026-02-23T20:41:30.229736"
+  },
+  {
+    "series": "VaR_1d",
+    "metric_name": "mape_drift",
+    "baseline_value": 0.1115,
+    "current_value": 0.2008,
+    "drift_pct": 0.8009,
+    "severity": "critical",
+    "threshold": 0.3,
+    "checked_at": "2026-02-23T20:41:30.231735"
+  },
+  {
+    "series": "VaR_1d",
+    "metric_name": "psi",
+    "baseline_value": 0.0,
+    "current_value": 0.1397,
+    "drift_pct": 0.1397,
+    "severity": "warning",
+    "threshold": 0.2,
+    "checked_at": "2026-02-23T20:41:30.231735"
+  },
+  {
+    "series": "VaR_1d",
+    "metric_name": "coverage_90",
+    "baseline_value": 0.9,
+    "current_value": 0.9,
+    "drift_pct": 0.0,
+    "severity": "ok",
+    "threshold": 0.6,
+    "checked_at": "2026-02-23T20:41:30.231735"
+  },
+  {
+    "series": "VaR_1d",
+    "metric_name": "ks_pvalue",
+    "baseline_value": 0.05,
+    "current_value": 0.4202,
+    "drift_pct": -0.3702,
+    "severity": "ok",
+    "threshold": 0.05,
+    "checked_at": "2026-02-23T20:41:30.231735"
+  },
+  {
+    "series": "Volatility",
+    "metric_name": "mape_drift",
+    "baseline_value": 0.1031,
+    "current_value": 0.0946,
+    "drift_pct": -0.0824,
+    "severity": "ok",
+    "threshold": 0.3,
+    "checked_at": "2026-02-23T20:41:30.233835"
+  },
+  {
+    "series": "Volatility",
+    "metric_name": "psi",
+    "baseline_value": 0.0,
+    "current_value": 0.2889,
+    "drift_pct": 0.2889,
+    "severity": "critical",
+    "threshold": 0.2,
+    "checked_at": "2026-02-23T20:41:30.233835"
+  },
+  {
+    "series": "Volatility",
+    "metric_name": "coverage_90",
+    "baseline_value": 0.9,
+    "current_value": 0.911,
+    "drift_pct": 0.011,
+    "severity": "ok",
+    "threshold": 0.6,
+    "checked_at": "2026-02-23T20:41:30.233835"
+  },
+  {
+    "series": "Volatility",
+    "metric_name": "ks_pvalue",
+    "baseline_value": 0.05,
+    "current_value": 0.1441,
+    "drift_pct": -0.0941,
+    "severity": "ok",
+    "threshold": 0.05,
+    "checked_at": "2026-02-23T20:41:30.233835"
+  },
+  {
+    "series": "PnL",
+    "metric_name": "mape_drift",
+    "baseline_value": 0.0786,
+    "current_value": 0.0985,
+    "drift_pct": 0.2532,
+    "severity": "warning",
+    "threshold": 0.3,
+    "checked_at": "2026-02-23T20:48:31.810804"
+  },
+  {
+    "series": "PnL",
+    "metric_name": "psi",
+    "baseline_value": 0.0,
+    "current_value": 0.2975,
+    "drift_pct": 0.2975,
+    "severity": "critical",
+    "threshold": 0.2,
+    "checked_at": "2026-02-23T20:48:31.810804"
+  },
+  {
+    "series": "PnL",
+    "metric_name": "coverage_90",
+    "baseline_value": 0.9,
+    "current_value": 0.948,
+    "drift_pct": 0.048,
+    "severity": "ok",
+    "threshold": 0.6,
+    "checked_at": "2026-02-23T20:48:31.810804"
+  },
+  {
+    "series": "PnL",
+    "metric_name": "ks_pvalue",
+    "baseline_value": 0.05,
+    "current_value": 0.0313,
+    "drift_pct": 0.0187,
+    "severity": "warning",
+    "threshold": 0.05,
+    "checked_at": "2026-02-23T20:48:31.810804"
+  },
+  {
+    "series": "VaR_1d",
+    "metric_name": "mape_drift",
+    "baseline_value": 0.1115,
+    "current_value": 0.2008,
+    "drift_pct": 0.8009,
+    "severity": "critical",
+    "threshold": 0.3,
+    "checked_at": "2026-02-23T20:48:31.812770"
+  },
+  {
+    "series": "VaR_1d",
+    "metric_name": "psi",
+    "baseline_value": 0.0,
+    "current_value": 0.1397,
+    "drift_pct": 0.1397,
+    "severity": "warning",
+    "threshold": 0.2,
+    "checked_at": "2026-02-23T20:48:31.812770"
+  },
+  {
+    "series": "VaR_1d",
+    "metric_name": "coverage_90",
+    "baseline_value": 0.9,
+    "current_value": 0.9,
+    "drift_pct": 0.0,
+    "severity": "ok",
+    "threshold": 0.6,
+    "checked_at": "2026-02-23T20:48:31.812770"
+  },
+  {
+    "series": "VaR_1d",
+    "metric_name": "ks_pvalue",
+    "baseline_value": 0.05,
+    "current_value": 0.4202,
+    "drift_pct": -0.3702,
+    "severity": "ok",
+    "threshold": 0.05,
+    "checked_at": "2026-02-23T20:48:31.812770"
+  },
+  {
+    "series": "Volatility",
+    "metric_name": "mape_drift",
+    "baseline_value": 0.1031,
+    "current_value": 0.0946,
+    "drift_pct": -0.0824,
+    "severity": "ok",
+    "threshold": 0.3,
+    "checked_at": "2026-02-23T20:48:31.813767"
+  },
+  {
+    "series": "Volatility",
+    "metric_name": "psi",
+    "baseline_value": 0.0,
+    "current_value": 0.2889,
+    "drift_pct": 0.2889,
+    "severity": "critical",
+    "threshold": 0.2,
+    "checked_at": "2026-02-23T20:48:31.813767"
+  },
+  {
+    "series": "Volatility",
+    "metric_name": "coverage_90",
+    "baseline_value": 0.9,
+    "current_value": 0.911,
+    "drift_pct": 0.011,
+    "severity": "ok",
+    "threshold": 0.6,
+    "checked_at": "2026-02-23T20:48:31.813767"
+  },
+  {
+    "series": "Volatility",
+    "metric_name": "ks_pvalue",
+    "baseline_value": 0.05,
+    "current_value": 0.1441,
+    "drift_pct": -0.0941,
+    "severity": "ok",
+    "threshold": 0.05,
+    "checked_at": "2026-02-23T20:48:31.813767"
+  },
+  {
+    "series": "PnL",
+    "metric_name": "mape_drift",
+    "baseline_value": 0.0532,
+    "current_value": 0.0606,
+    "drift_pct": 0.1391,
+    "severity": "ok",
+    "threshold": 0.3,
+    "checked_at": "2026-06-20T16:40:41.439271"
+  },
+  {
+    "series": "PnL",
+    "metric_name": "psi",
+    "baseline_value": 0.0,
+    "current_value": 0.4331,
+    "drift_pct": 0.4331,
+    "severity": "critical",
+    "threshold": 0.2,
+    "checked_at": "2026-06-20T16:40:41.439271"
+  },
+  {
+    "series": "PnL",
+    "metric_name": "coverage_90",
+    "baseline_value": 0.9,
+    "current_value": 0.819,
+    "drift_pct": -0.081,
+    "severity": "ok",
+    "threshold": 0.6,
+    "checked_at": "2026-06-20T16:40:41.439271"
+  },
+  {
+    "series": "PnL",
+    "metric_name": "ks_pvalue",
+    "baseline_value": 0.05,
+    "current_value": 0.311,
+    "drift_pct": -0.261,
+    "severity": "ok",
+    "threshold": 0.05,
+    "checked_at": "2026-06-20T16:40:41.439271"
+  },
+  {
+    "series": "VaR_1d",
+    "metric_name": "mape_drift",
+    "baseline_value": 0.0731,
+    "current_value": 0.2174,
+    "drift_pct": 1.974,
+    "severity": "critical",
+    "threshold": 0.3,
+    "checked_at": "2026-06-20T16:40:41.442273"
+  },
+  {
+    "series": "VaR_1d",
+    "metric_name": "psi",
+    "baseline_value": 0.0,
+    "current_value": 0.1533,
+    "drift_pct": 0.1533,
+    "severity": "warning",
+    "threshold": 0.2,
+    "checked_at": "2026-06-20T16:40:41.442273"
+  },
+  {
+    "series": "VaR_1d",
+    "metric_name": "coverage_90",
+    "baseline_value": 0.9,
+    "current_value": 0.841,
+    "drift_pct": -0.059,
+    "severity": "ok",
+    "threshold": 0.6,
+    "checked_at": "2026-06-20T16:40:41.442273"
+  },
+  {
+    "series": "VaR_1d",
+    "metric_name": "ks_pvalue",
+    "baseline_value": 0.05,
+    "current_value": 0.461,
+    "drift_pct": -0.411,
+    "severity": "ok",
+    "threshold": 0.05,
+    "checked_at": "2026-06-20T16:40:41.442273"
+  },
+  {
+    "series": "Volatility",
+    "metric_name": "mape_drift",
+    "baseline_value": 0.0492,
+    "current_value": 0.1112,
+    "drift_pct": 1.2602,
+    "severity": "critical",
+    "threshold": 0.3,
+    "checked_at": "2026-06-20T16:40:41.444278"
+  },
+  {
+    "series": "Volatility",
+    "metric_name": "psi",
+    "baseline_value": 0.0,
+    "current_value": 0.1132,
+    "drift_pct": 0.1132,
+    "severity": "warning",
+    "threshold": 0.2,
+    "checked_at": "2026-06-20T16:40:41.444278"
+  },
+  {
+    "series": "Volatility",
+    "metric_name": "coverage_90",
+    "baseline_value": 0.9,
+    "current_value": 0.691,
+    "drift_pct": -0.209,
+    "severity": "warning",
+    "threshold": 0.6,
+    "checked_at": "2026-06-20T16:40:41.444278"
+  },
+  {
+    "series": "Volatility",
+    "metric_name": "ks_pvalue",
+    "baseline_value": 0.05,
+    "current_value": 0.9011,
+    "drift_pct": -0.8511,
+    "severity": "ok",
+    "threshold": 0.05,
+    "checked_at": "2026-06-20T16:40:41.444278"
+  }
+]

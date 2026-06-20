@@ -1,0 +1,150 @@
+version: "3.9"
+
+# ─────────────────────────────────────────────────────────
+# CIB FLOW — Infrastructure Stack
+# Services : Postgres · n8n · MinIO · MLflow
+# Usage    : docker compose up -d
+# ─────────────────────────────────────────────────────────
+
+services:
+
+  # ── Postgres : metadata + audit + staging ──────────────
+  postgres:
+    image: postgres:16-alpine
+    container_name: cibflow_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB:       cibflow
+      POSTGRES_USER:     cibflow
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-cibflow_secret}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./infra/sql/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U cibflow"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ── MinIO : object store (S3-compatible) for artefacts ──
+  minio:
+    image: minio/minio:latest
+    container_name: cibflow_minio
+    restart: unless-stopped
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER:     ${MINIO_ROOT_USER:-cibflow}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:-cibflow_minio_secret}
+    ports:
+      - "9000:9000"   # S3 API
+      - "9001:9001"   # Console UI
+    volumes:
+      - minio_data:/data
+    healthcheck:
+      test: ["CMD", "mc", "ready", "local"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ── MLflow : model registry + experiment tracking ───────
+  mlflow:
+    image: ghcr.io/mlflow/mlflow:v2.12.2
+    container_name: cibflow_mlflow
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    command: >
+      mlflow server
+      --backend-store-uri postgresql://cibflow:${POSTGRES_PASSWORD:-cibflow_secret}@postgres:5432/cibflow
+      --default-artifact-root s3://cibflow-mlflow/
+      --host 0.0.0.0
+      --port 5000
+    environment:
+      MLFLOW_S3_ENDPOINT_URL:      http://minio:9000
+      AWS_ACCESS_KEY_ID:           ${MINIO_ROOT_USER:-cibflow}
+      AWS_SECRET_ACCESS_KEY:       ${MINIO_ROOT_PASSWORD:-cibflow_minio_secret}
+    ports:
+      - "5000:5000"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5000/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+  # ── n8n : workflow orchestrator (self-hosted) ───────────
+  n8n:
+    image: n8nio/n8n:1.36.1
+    container_name: cibflow_n8n
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      N8N_BASIC_AUTH_ACTIVE:   "true"
+      N8N_BASIC_AUTH_USER:     ${N8N_USER:-admin}
+      N8N_BASIC_AUTH_PASSWORD: ${N8N_PASSWORD:-cibflow_n8n_secret}
+      DB_TYPE:                 postgresdb
+      DB_POSTGRESDB_HOST:      postgres
+      DB_POSTGRESDB_PORT:      5432
+      DB_POSTGRESDB_DATABASE:  cibflow
+      DB_POSTGRESDB_USER:      cibflow
+      DB_POSTGRESDB_PASSWORD:  ${POSTGRES_PASSWORD:-cibflow_secret}
+      DB_POSTGRESDB_SCHEMA:    n8n
+      N8N_ENCRYPTION_KEY:      ${N8N_ENCRYPTION_KEY:-changeme_32chars_minimum_key!!}
+      WEBHOOK_URL:             ${N8N_WEBHOOK_URL:-http://localhost:5678}
+      N8N_RUNNERS_ENABLED:     "true"
+      TZ:                      Europe/Paris
+    ports:
+      - "5678:5678"
+    volumes:
+      - n8n_data:/home/node/.n8n
+      - ./infra/n8n_workflows:/workflows:ro   # Import workflows at startup
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:5678/healthz | grep ok"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+  # ── CIB Flow App : Python agent runner ──────────────────
+  cibflow:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: cibflow_app
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+      minio:
+        condition: service_healthy
+      mlflow:
+        condition: service_healthy
+    environment:
+      DATABASE_URL:             postgresql://cibflow:${POSTGRES_PASSWORD:-cibflow_secret}@postgres:5432/cibflow
+      S3_ENDPOINT_URL:         http://minio:9000
+      AWS_ACCESS_KEY_ID:       ${MINIO_ROOT_USER:-cibflow}
+      AWS_SECRET_ACCESS_KEY:   ${MINIO_ROOT_PASSWORD:-cibflow_minio_secret}
+      MLFLOW_TRACKING_URI:     http://mlflow:5000
+      ANTHROPIC_API_KEY:       ${ANTHROPIC_API_KEY}
+      TEAMS_WEBHOOK_URL:       ${TEAMS_WEBHOOK_URL:-}
+      JIRA_BASE_URL:           ${JIRA_BASE_URL:-}
+      JIRA_API_TOKEN:          ${JIRA_API_TOKEN:-}
+      JIRA_USER_EMAIL:         ${JIRA_USER_EMAIL:-}
+      JIRA_PROJECT_KEY:        ${JIRA_PROJECT_KEY:-RISK}
+      LOG_LEVEL:               ${LOG_LEVEL:-INFO}
+    volumes:
+      - ./reports:/app/reports
+      - ./logs:/app/logs
+    command: python -m polaris.scheduler   # ou: uvicorn polaris.api:app
+
+volumes:
+  postgres_data:
+  minio_data:
+  n8n_data:
+
+networks:
+  default:
+    name: cibflow_net
